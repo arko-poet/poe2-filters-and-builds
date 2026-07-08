@@ -284,9 +284,9 @@ Show
     SetBorderColor 255 255 255 255
     SetTextColor 255 255 255 255
     SetBackgroundColor 102 153 153 168
-    MinimapIcon 2 Cyan Circle
-    PlayEffect Cyan Temp
-    CustomAlertSound "sounds/scrap.ogg" 300
+    # MinimapIcon 2 Cyan Circle
+    # PlayEffect Cyan Temp
+    # CustomAlertSound "sounds/scrap.ogg" 300
 
 Show
     BaseType == "Orb of Augmentation"
@@ -316,7 +316,7 @@ Show
 #     SetBorderColor 0 0 0 255   
 #     SetBackgroundColor 0 140 80 168
 
-Show
+Hide
     BaseType == "Chance Shard"
     SetFontSize 38
     SetTextColor 0 0 0 255
@@ -324,6 +324,13 @@ Show
     SetBackgroundColor 169 169 169 168
 
 #===============================================================================================
+Hide
+    BaseType == "Verisium" "Gnawed Jawbone" "Gnawed Rib" "Gnawed Collarbone"
+    SetFontSize 32
+    SetBorderColor 255 255 255 255
+    SetTextColor 255 255 255 255
+    SetBackgroundColor 102 153 153 168
+
 
 Hide
     BaseType == "Artificer's Shard"
@@ -331,7 +338,7 @@ Hide
     SetBorderColor 255 255 255 255
     SetTextColor 255 255 255 255
     SetBackgroundColor 102 153 153 168
-    CustomAlertSound "sounds/shard.ogg" 300
+    # CustomAlertSound "sounds/shard.ogg" 300
 
 Hide
     BaseType == "Transmutation Shard"
@@ -2517,6 +2524,7 @@ Show
     SetBorderColor 255 255 0 255
     AreaLevel >= 16
     BaseEvasion == 0
+    BaseEnergyShield == 0
 
 Show
     Class == "Shields"
@@ -2527,6 +2535,7 @@ Show
     SetBorderColor 51 153 255 255
     AreaLevel >= 16
     BaseEvasion == 0
+    BaseEnergyShield == 0
 # Show
 #     Class == "Spears"
 #     Rarity Normal
@@ -2611,6 +2620,32 @@ Show
 #     BaseArmour == 0
 #     BaseEvasion > 0
 #     BaseEnergyShield == 0
+Show
+    Rarity Rare
+    AreaLevel < 12
+    Class == "Talismans"
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 255 255 0 255
+    SetBorderColor 255 255 0 255
+
+Show
+    Rarity Magic
+    AreaLevel < 12
+    Class == "Talismans"
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 51 153 255 255
+    SetBorderColor 51 153 255 255
+
+Show
+    SetBackgroundColor 0 0 0 168
+    Rarity Normal
+    SetFontSize 40
+    AreaLevel < 12
+    Class == "Talismans"
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
 
 
 Show
