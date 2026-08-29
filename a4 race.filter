@@ -32,6 +32,14 @@ Show
 # [0001] Gold
 #===============================================================================================================
 
+Hide
+    BaseType == "Verisium"
+    SetTextColor 231 198 151 255
+    SetBorderColor 231 198 151 255
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 36
+
+
 Show # big gold stacks
     StackSize >= 500
     BaseType == "Gold"
@@ -102,7 +110,7 @@ Show
 # [0003] Trials of Ascendancy
 #===============================================================================================================
 
-Show
+Hide
     BaseType == "Djinn Barya" "Inscribed Ultimatum"
     SetTextColor 255 255 255 255
     SetBackgroundColor 255 92 138 168
@@ -218,7 +226,7 @@ Show
 #     SetTextColor 255 255 255 255
 #     SetBackgroundColor 102 153 153 168
 
-Show # hide etchers after act 1
+Hide # hide etchers after act 1
     BaseType == "Arcanist's Etcher"
     SetFontSize 40
     SetBorderColor 255 255 255 255
@@ -227,6 +235,7 @@ Show # hide etchers after act 1
     MinimapIcon 2 Cyan Circle
     PlayEffect Cyan Temp
     PlayAlertSound 11 300
+    AreaLevel >= 6
     
 Show
     BaseType == "Vaal Orb"
@@ -325,7 +334,7 @@ Hide
 
 #===============================================================================================
 Hide
-    BaseType == "Verisium" "Gnawed Jawbone" "Gnawed Rib" "Gnawed Collarbone"
+    BaseType == "Gnawed Jawbone" "Gnawed Rib" "Gnawed Collarbone"
     SetFontSize 32
     SetBorderColor 255 255 255 255
     SetTextColor 255 255 255 255
@@ -472,7 +481,7 @@ Hide # hide low level gems
 #===============================================================================================================
 
 Show # Best Socketables
-    BaseType == "Lesser Iron Rune" "Iron Rune" "Lesser Desert Rune" "Desert Rune" "Lesser Glacial Rune" "Glacial Rune" "Lesser Storm Rune" "Storm Rune" "Greater Iron Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Storm Rune"
+    BaseType == "Lesser Desert Rune" "Desert Rune" "Lesser Glacial Rune" "Glacial Rune" "Lesser Storm Rune" "Storm Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Storm Rune"
     SetFontSize 40
 	SetTextColor 128 0 128 255
 	SetBorderColor 128 0 128 255
@@ -887,7 +896,7 @@ Hide
 #Best Jewellery
 Show
     Rarity Rare
-    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet"
+    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet"
     SetFontSize 40
     SetBackgroundColor 255 255 0 168
     SetTextColor 0 0 0 255
@@ -898,7 +907,7 @@ Show
 
 Show
     Rarity Magic
-    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet"
+    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet"
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 51 153 255 168
@@ -909,7 +918,7 @@ Show
 
 Show
     Rarity Normal
-    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet"
+    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet"
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 255 255 255 168
@@ -1557,38 +1566,38 @@ Show
 #     PlayEffect White
 #     CustomAlertSound "sounds/helmet.ogg" 300
 
-Show
-    Rarity Rare
-    BaseType == "Elite Greathelm"
-    SetFontSize 40
-    SetBackgroundColor 255 255 0 168
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    MinimapIcon 2 Yellow UpsideDownHouse
-    PlayEffect Yellow
-    CustomAlertSound "sounds/rareHelmet.wav" 300
+# Show
+#     Rarity Rare
+#     BaseType == "Elite Greathelm"
+#     SetFontSize 40
+#     SetBackgroundColor 255 255 0 168
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     MinimapIcon 2 Yellow UpsideDownHouse
+#     PlayEffect Yellow
+#     CustomAlertSound "sounds/rareHelmet.wav" 300
 
-Show
-    Rarity Magic
-    BaseType == "Elite Greathelm"
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 51 153 255 168
-    SetFontSize 40
-    MinimapIcon 2 Blue UpsideDownHouse
-    PlayEffect Blue
-    CustomAlertSound "sounds/magicHelmet.wav" 300
+# Show
+#     Rarity Magic
+#     BaseType == "Elite Greathelm"
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     SetBackgroundColor 51 153 255 168
+#     SetFontSize 40
+#     MinimapIcon 2 Blue UpsideDownHouse
+#     PlayEffect Blue
+#     CustomAlertSound "sounds/magicHelmet.wav" 300
 
-Show
-    Rarity Normal
-    BaseType == "Elite Greathelm"
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 255 255 255 168
-    SetFontSize 40
-    MinimapIcon 2 White UpsideDownHouse
-    PlayEffect White
-    CustomAlertSound "sounds/helmet.ogg" 300
+# Show
+#     Rarity Normal
+#     BaseType == "Elite Greathelm"
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     SetBackgroundColor 255 255 255 168
+#     SetFontSize 40
+#     MinimapIcon 2 White UpsideDownHouse
+#     PlayEffect White
+#     CustomAlertSound "sounds/helmet.ogg" 300
 
 Show
     Rarity Rare
@@ -1802,38 +1811,38 @@ Show
 #     PlayEffect White
 #     CustomAlertSound "sounds/body.ogg" 300
 
-Show
-    Rarity Rare
-    BaseType == "Full Plate"
-    SetFontSize 40
-    SetBackgroundColor 255 255 0 168
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    MinimapIcon 2 Yellow UpsideDownHouse
-    PlayEffect Yellow
-    CustomAlertSound "sounds/rareBody.wav" 300
+# Show
+#     Rarity Rare
+#     BaseType == "Full Plate"
+#     SetFontSize 40
+#     SetBackgroundColor 255 255 0 168
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     MinimapIcon 2 Yellow UpsideDownHouse
+#     PlayEffect Yellow
+#     CustomAlertSound "sounds/rareBody.wav" 300
 
-Show
-    Rarity Magic
-    BaseType == "Full Plate"
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 51 153 255 168
-    SetFontSize 40
-    MinimapIcon 2 Blue UpsideDownHouse
-    PlayEffect Blue
-    CustomAlertSound "sounds/magicBody.wav" 300
+# Show
+#     Rarity Magic
+#     BaseType == "Full Plate"
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     SetBackgroundColor 51 153 255 168
+#     SetFontSize 40
+#     MinimapIcon 2 Blue UpsideDownHouse
+#     PlayEffect Blue
+#     CustomAlertSound "sounds/magicBody.wav" 300
 
-Show
-    Rarity Normal
-    BaseType == "Full Plate"
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 255 255 255 168
-    SetFontSize 40
-    MinimapIcon 2 White UpsideDownHouse
-    PlayEffect White
-    CustomAlertSound "sounds/body.ogg" 300
+# Show
+#     Rarity Normal
+#     BaseType == "Full Plate"
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     SetBackgroundColor 255 255 255 168
+#     SetFontSize 40
+#     MinimapIcon 2 White UpsideDownHouse
+#     PlayEffect White
+#     CustomAlertSound "sounds/body.ogg" 300
 
 Show
     Rarity Rare
@@ -2119,10 +2128,47 @@ Show
     CustomAlertSound "sounds/talisman.ogg" 300
 #===============================================================================================================
 # Weapon Progression
+# Show
+#     Rarity Rare
+#     Class == "Crossbows"
+#     BaseType == "Bombard Crossbow"
+#     SetFontSize 42
+#     SetBackgroundColor 255 255 0 168
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     MinimapIcon 2 Yellow UpsideDownHouse
+#     PlayEffect Yellow
+#     CustomAlertSound "sounds/rareCrossbow.wav" 300
+
+# Show
+#     Rarity Magic
+#     Class == "Crossbows"
+#     BaseType == "Bombard Crossbow"
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     SetBackgroundColor 51 153 255 168
+#     SetFontSize 42
+#     MinimapIcon 2 Blue UpsideDownHouse
+#     PlayEffect Blue
+#     CustomAlertSound "sounds/magicCrossbow.wav" 300
+
+# Show
+#     Rarity Normal
+#     Class == "Crossbows"
+#     BaseType == "Bombard Crossbow"
+#     SetTextColor 0 0 0 255
+#     SetBorderColor 0 0 0 255
+#     SetBackgroundColor 255 255 255 168
+#     SetFontSize 42
+#     MinimapIcon 2 White UpsideDownHouse
+#     PlayEffect White
+#     CustomAlertSound "sounds/crossbow.ogg" 300
+
+
 Show
     Rarity Rare
     Class == "Crossbows"
-    BaseType == "Bombard Crossbow"
+    BaseType == "Alloy Crossbow"
     SetFontSize 42
     SetBackgroundColor 255 255 0 168
     SetTextColor 0 0 0 255
@@ -2134,46 +2180,7 @@ Show
 Show
     Rarity Magic
     Class == "Crossbows"
-    BaseType == "Bombard Crossbow"
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 51 153 255 168
-    SetFontSize 42
-    MinimapIcon 2 Blue UpsideDownHouse
-    PlayEffect Blue
-    CustomAlertSound "sounds/magicCrossbow.wav" 300
-
-Show
-    Rarity Normal
-    Class == "Crossbows"
-    BaseType == "Bombard Crossbow"
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    SetBackgroundColor 255 255 255 168
-    SetFontSize 42
-    MinimapIcon 2 White UpsideDownHouse
-    PlayEffect White
-    CustomAlertSound "sounds/crossbow.ogg" 300
-
-
-Show
-    Rarity Rare
-    Class == "Crossbows"
     BaseType == "Alloy Crossbow"
-    AreaLevel < 33
-    SetFontSize 42
-    SetBackgroundColor 255 255 0 168
-    SetTextColor 0 0 0 255
-    SetBorderColor 0 0 0 255
-    MinimapIcon 2 Yellow UpsideDownHouse
-    PlayEffect Yellow
-    CustomAlertSound "sounds/rareCrossbow.wav" 300
-
-Show
-    Rarity Magic
-    Class == "Crossbows"
-    BaseType == "Alloy Crossbow"
-    AreaLevel < 33
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 51 153 255 168
@@ -2186,7 +2193,6 @@ Show
     Rarity Normal
     Class == "Crossbows"
     BaseType == "Alloy Crossbow"
-    AreaLevel < 33
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 255 255 255 168
@@ -2649,7 +2655,7 @@ Show
 
 
 Show
-    Class == "Body Armours" "Gloves" "Helmets" "Boots"
+    Class == "Body Armours" "Helmets"
     Rarity Rare
     AreaLevel < 33
     SetBackgroundColor 0 0 0 168
@@ -2661,7 +2667,7 @@ Show
     BaseEnergyShield == 0
 
 Show
-    Class == "Body Armours" "Gloves" "Helmets" "Boots"
+    Class == "Body Armours" "Helmets"
     Rarity Magic
     AreaLevel < 33
     SetBackgroundColor 0 0 0 168
@@ -2677,16 +2683,87 @@ Show
     Rarity Normal
     SetFontSize 40
     AreaLevel < 33
-    Class == "Body Armours" "Gloves" "Helmets" "Boots"
+    Class == "Body Armours" "Helmets"
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
     BaseArmour > 0
     BaseEvasion == 0
     BaseEnergyShield == 0
 
+Show
+    Class == "Gloves"
+    Rarity Rare
+    AreaLevel < 33
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 255 255 0 255
+    SetBorderColor 255 165 0 255
+    BaseArmour > 0
+    BaseEvasion == 0
+    BaseEnergyShield == 0
 
 Show
-    Class == "Body Armours" "Gloves" "Helmets" "Boots"
+    Class == "Gloves"
+    Rarity Magic
+    AreaLevel < 33
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 51 153 255 255
+    SetBorderColor 255 165 0 255
+    BaseArmour > 0
+    BaseEvasion == 0
+    BaseEnergyShield == 0
+
+Show
+    SetBackgroundColor 0 0 0 168
+    Rarity Normal
+    SetFontSize 40
+    AreaLevel < 33
+    Class == "Gloves"
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 165 0 255
+    BaseArmour > 0
+    BaseEvasion == 0
+    BaseEnergyShield == 0
+
+Show
+    Class == "Boots"
+    Rarity Rare
+    AreaLevel < 33
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 255 255 0 255
+    SetBorderColor 0 200 0 255
+    BaseArmour > 0
+    BaseEvasion == 0
+    BaseEnergyShield == 0
+
+Show
+    Class == "Boots"
+    Rarity Magic
+    AreaLevel < 33
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 51 153 255 255
+    SetBorderColor 0 200 0 255
+    BaseArmour > 0
+    BaseEvasion == 0
+    BaseEnergyShield == 0
+
+Show
+    SetBackgroundColor 0 0 0 168
+    Rarity Normal
+    SetFontSize 40
+    AreaLevel < 33
+    Class == "Boots"
+    SetTextColor 255 255 255 255
+    SetBorderColor 0 200 0 255
+    BaseArmour > 0
+    BaseEvasion == 0
+    BaseEnergyShield == 0
+
+Show
+    Class == "Body Armours" "Helmets"
     Rarity Rare
     SetBackgroundColor 0 0 0 168
     SetFontSize 36
@@ -2694,13 +2771,48 @@ Show
     BaseEnergyShield == 0
 
 Show
-    Class == "Body Armours" "Gloves" "Helmets" "Boots"
+    Class == "Body Armours" "Helmets"
     Rarity Magic
     SetBackgroundColor 0 0 0 168
     SetFontSize 36
     SetTextColor 51 153 255 255
     BaseEnergyShield == 0
 
+Show
+    Class == "Gloves"
+    Rarity Rare
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 36
+    SetTextColor 255 255 0 255
+    SetBorderColor 255 165 0 255
+    BaseEnergyShield == 0
+
+Show
+    Class == "Gloves"
+    Rarity Magic
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 36
+    SetTextColor 51 153 255 255
+    SetBorderColor 255 165 0 255
+    BaseEnergyShield == 0
+
+Show
+    Class == "Boots"
+    Rarity Rare
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 36
+    SetTextColor 255 255 0 255
+    SetBorderColor 0 200 0 255
+    BaseEnergyShield == 0
+
+Show
+    Class == "Boots"
+    Rarity Magic
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 36
+    SetTextColor 51 153 255 255
+    SetBorderColor 0 200 0 255
+    BaseEnergyShield == 0 
 # Show
 #     SetBackgroundColor 0 0 0 168
 #     Rarity Normal
@@ -2755,6 +2867,13 @@ Hide # Normal Armour
     AreaLevel >= 6
     Class == "Body Armours" "Helmets" "Gloves" "Boots"
 
+Hide # Normal Armour
+    Rarity Magic
+    AreaLevel >= 6
+    Class == "Body Armours"
+    BaseArmour == 0
+    BaseEvasion == 0
+
 # Hide # Magic Weapons
 #     Class == "Talismans"
 #     AreaLevel >= 16
@@ -2766,17 +2885,17 @@ Hide # Normal Armour
 #     Rarity Normal
 
 Hide # Normal Weapons
-    Class == "Bucklers"
+    Class == "Bows"
     AreaLevel >= 16
     Rarity Normal Magic
 
 Hide # Magic Weapons
-    Class == "Quarterstaves" "Sceptres" "Bows" "Shields" "Quivers" "One Hand Maces" "Two Hand Maces""Staves" "Foci" "Wands" "Spears"
+    Class == "Quarterstaves" "Sceptres" "Shields" "Quivers" "One Hand Maces" "Two Hand Maces""Staves" "Foci" "Wands" "Spears" "Bucklers" "Bows"
     AreaLevel >= 2
     Rarity Magic
 
 Hide # Normal Weapons
-    Class == "Quarterstaves" "Sceptres" "Bows" "Shields" "Quivers" "One Hand Maces" "Two Hand Maces""Staves" "Foci" "Wands" "Spears"
+    Class == "Quarterstaves" "Sceptres" "Shields" "Quivers" "One Hand Maces" "Two Hand Maces""Staves" "Foci" "Wands" "Spears" "Bucklers" "Bows"
     AreaLevel >= 2
     Rarity Normal
 
@@ -2794,23 +2913,26 @@ Show
     # AreaLevel <= 33
     SetTextColor 255 255 0 255
     SetBackgroundColor 0 0 0 168
-    SetFontSize 38
+    SetFontSize 40
+    SetBorderColor 255 255 0 255
 
 Show
     Class == "Amulets" "Belts" "Rings"
     Rarity Magic
     # AreaLevel <= 33
     SetBackgroundColor 0 0 0 168
-    SetFontSize 38
+    SetFontSize 40
     SetTextColor 51 153 255 255
+    SetBorderColor 51 153 255 255
 
 Show
     Class == "Amulets" "Belts" "Rings"
     Rarity Normal
     # AreaLevel <= 33
     SetBackgroundColor 0 0 0 168
-    SetFontSize 38
+    SetFontSize 40
     SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
 
 #===============================================================================================================
 
@@ -2849,11 +2971,34 @@ Show
 #     SetFontSize 36
 #     SetTextColor 255 255 0 255
 #     SetBorderColor 255 255 0 255
+Show
+    Rarity Rare
+    SetTextColor 255 255 0 255
+    SetBorderColor 231 198 151 255
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    AreaLevel < 33
+
+Show
+    Rarity Magic
+    SetBackgroundColor 0 0 0 0
+    SetFontSize 32
+    SetTextColor 51 153 255 255
+    Class == "Gloves"
+    SetBorderColor 255 165 0 255
+
+Show
+    Rarity Magic
+    SetBackgroundColor 0 0 0 0
+    SetFontSize 32
+    SetTextColor 51 153 255 255
+    Class == "Boots"
+    SetBorderColor 0 200 0 255
 
 Show
     Rarity Rare
     SetBackgroundColor 0 0 0 0
-    SetFontSize 40
+    SetFontSize 32
     SetTextColor 255 255 0 255
 
 Show
