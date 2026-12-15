@@ -1,4 +1,7 @@
-Show # Uniques
+#===============================================================================================================
+# [001] Uniques
+#===============================================================================================================
+Show
     Rarity Unique
     SetFontSize 40
 	SetTextColor 255 117 24 255
@@ -8,9 +11,9 @@ Show # Uniques
     MinimapIcon 0 Brown Star
     PlayEffect Brown
 #===============================================================================================================
-# [0000] Maps
+# [002] Maps
 #===============================================================================================================
-Show # Waystones, Tablets, Trials
+Show # Waystones, Tablets
     Class == "Waystones" "Tablet"
     SetTextColor 255 255 255 255
     SetBackgroundColor 255 92 138 168
@@ -20,7 +23,7 @@ Show # Waystones, Tablets, Trials
     MinimapIcon 2 Pink Square
     PlayAlertSound 14 300
 
- Show # Trials of Ascendancy
+Show # Trials
     BaseType == "Djinn Barya" "Inscribed Ultimatum"
     SetTextColor 255 255 255 255
     SetBackgroundColor 255 92 138 168
@@ -29,11 +32,26 @@ Show # Waystones, Tablets, Trials
     PlayEffect Pink
     MinimapIcon 2 Pink Square
     PlayAlertSound 14 300
+
+Show # Relics
+    BaseType == "Amphora Relic" "Coffer Relic" "Incense Relic" "Seal Relic" "Tapestry Relic" "Urn Relic" "Vase Relic"
+    SetFontSize 40
+    SetTextColor 0 255 255 255
+    SetBorderColor 0 255 255 255
+    SetBackgroundColor 0 0 0 168
+    PlayEffect Cyan
+    PlayAlertSound 12 300
+Show # Keys
+    BaseType == "Bronze Key" "Gold Key" "Silver Key"
+    SetFontSize 40
+    SetTextColor 128 255 128 255
+    PlayEffect Green
+    MinimapIcon 2 Green Diamond
+    SetBorderColor 128 255 128 255
+    SetBackgroundColor 0 0 0 168
+    PlayAlertSound 12 300
 #===============================================================================================================
-# End of Waystones
-#===============================================================================================================
-#===============================================================================================================
-# [0001] Gold
+# [003] Gold
 #===============================================================================================================
 Show # big gold stacks
     StackSize >= 5000
@@ -70,12 +88,9 @@ Show # remaining gold stacks
     SetFontSize 32
 
 #===============================================================================================================
-# End of Gold
+# [004] Quest Items
 #===============================================================================================================
-#===============================================================================================================
-# [0002] Special
-#===============================================================================================================
-Show # Quest Items
+Show
     Class "Quest Items" "Instance Local Items" 
     SetFontSize 40
     SetTextColor 128 255 128 255
@@ -85,36 +100,38 @@ Show # Quest Items
     SetBackgroundColor 0 0 0 168
     PlayAlertSound 12 300
 
-Show # Keys
-    BaseType == "Bronze Key" "Gold Key" "Silver Key"
-    SetFontSize 40
-    SetTextColor 128 255 128 255
-    PlayEffect Green
-    MinimapIcon 2 Green Diamond
-    SetBorderColor 128 255 128 255
-    SetBackgroundColor 0 0 0 168
-    PlayAlertSound 12 300
+
 
 #===============================================================================================================
-# End of Special
+# [005] Currency
 #===============================================================================================================
-#===============================================================================================================
-# [0003] Relics
-#===============================================================================================================
-Show # Relics
-    BaseType == "Amphora Relic" "Coffer Relic" "Incense Relic" "Seal Relic" "Tapestry Relic" "Urn Relic" "Vase Relic"
+Show # Essences     
+    BaseType == "Greater Essence of Command" "Greater Essence of Alacrity" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Battle" "Greater Essence of Ruin" "Greater Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Electricity"
     SetFontSize 40
-    SetTextColor 0 255 255 255
-    SetBorderColor 0 255 255 255
-    SetBackgroundColor 0 0 0 168
-    PlayEffect Cyan
-    PlayAlertSound 12 300
-#===============================================================================================================
-# End of Relics
-#===============================================================================================================
-#===============================================================================================================
-# [0003] Currency
-#===============================================================================================================
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 163 53 238 168
+    MinimapIcon 2 Purple Circle
+    PlayEffect Purple Temp
+    PlayAlertSound 2 300
+Show # Omens
+    Class == "Omen"
+    SetFontSize 40
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 163 53 238 168
+    MinimapIcon 2 Purple Circle
+    PlayEffect Purple Temp
+    PlayAlertSound 2 300
+Show # Wombgifts
+    Class == "Wombgifts"
+    SetFontSize 40
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 163 53 238 168
+    MinimapIcon 2 Purple Circle
+    PlayEffect Purple Temp
+    PlayAlertSound 2 300
 Show # T1 Currency
 	BaseType == "Albino Rhoa Feather" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib" "Celestial Alloy" "Divine Orb" "Hinekora's Lock" "Mirror of Kalandra" "Olroth's Crest of the Sun" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Flux" "Perfect Jeweller's Orb" "Thaumaturgic Flux (Level 20)" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Vaal Cultivation Orb"
     SetFontSize 45
@@ -144,10 +161,8 @@ Show # T3 Currency
     MinimapIcon 2 Purple Circle
     PlayEffect Purple Temp
     PlayAlertSound 2 300
-
-
-Show # Common Currency
-    BaseType == "Orb of Transmutation" "Glassblower's Bauble" "Greater Orb of Transmutation" "Greater Orb of Augmentation" "Preserved Jawbone" "Gnawed Rib" "Exalted Orb" "Orb of Alchemy" "Orb of Augmentation" "Gnawed Jawbone"
+Show # T4 Currency
+    BaseType == "Orb of Transmutation" "Glassblower's Bauble" "Greater Orb of Transmutation" "Greater Orb of Augmentation" "Preserved Jawbone" "Gnawed Rib" "Exalted Orb" "Orb of Alchemy" "Orb of Augmentation" "Gnawed Jawbone" "Artificer's Orb" "Blacksmith's Whetstone" "Armourer's Scrap" "Regal Orb"
     SetFontSize 38
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
@@ -156,57 +171,27 @@ Show # Common Currency
     PlayEffect Green Temp
     PlayAlertSound 11 300
 
-Show # Essences     
-    BaseType == "Greater Essence of Command" "Greater Essence of Alacrity" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Battle" "Greater Essence of Ruin" "Greater Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Electricity"
-    SetFontSize 40
-    SetTextColor 255 255 255 255
-    SetBorderColor 255 255 255 255
-    SetBackgroundColor 163 53 238 168
-    MinimapIcon 2 Purple Circle
-    PlayEffect Purple Temp
-    PlayAlertSound 2 300
-Show # Omen
-    Class == "Omen"
-    SetFontSize 40
-    SetTextColor 255 255 255 255
-    SetBorderColor 255 255 255 255
-    SetBackgroundColor 163 53 238 168
-    MinimapIcon 2 Purple Circle
-    PlayEffect Purple Temp
-    PlayAlertSound 2 300
-Show # Wombgifts
-    Class == "Wombgifts"
-    SetFontSize 40
-    SetTextColor 255 255 255 255
-    SetBorderColor 255 255 255 255
-    SetBackgroundColor 163 53 238 168
-    MinimapIcon 2 Purple Circle
-    PlayEffect Purple Temp
-    PlayAlertSound 2 300
-Hide # Currency
-    BaseType == "Scroll of Wisdom" "Regal Shard"
-Show # T4 Currency
+Show # T5 Currency
     Class == "Stackable Currency"
-    BaseType == "Lesser Jeweller's Orb" "Artificer's Orb" "Blacksmith's Whetstone" "Armourer's Scrap" "Regal Orb"
+    BaseType == "Lesser Jeweller's Orb" 
     SetFontSize 36
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 255 255 255 168
     MinimapIcon 2 White Circle
+Hide # Currency
+    BaseType == "Scroll of Wisdom" "Regal Shard"
 Show # Base Currency
     Class == "Stackable Currency"
-    SetFontSize 40
+    SetFontSize 38
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
-    SetBackgroundColor 163 53 238 168
-    MinimapIcon 2 Purple Circle
-    PlayEffect Purple Temp
-    PlayAlertSound 2 300
+    SetBackgroundColor 0 140 80 168
+    MinimapIcon 2 Green Circle
+    PlayEffect Green Temp
+    PlayAlertSound 11 300
 #===============================================================================================================
-# End of Campaign Currency
-#===============================================================================================================
-#===============================================================================================================
-# [0004] Gems
+# [006] Gems
 #===============================================================================================================
 Show # Support Gems
     BaseType == "Uncut Support Gem (Level 5)"
@@ -247,42 +232,40 @@ Show # Unique
     MinimapIcon 0 Brown Star
     PlayEffect Brown
 #===============================================================================================================
-# End of Gems
+# [007] Augments
 #===============================================================================================================
-#===============================================================================================================
-# [0005] Augments
-#===============================================================================================================
+Hide # Bad Augments
+    BaseType == "Greater Mind Rune" "Greater Stone Rune" "Greater Inspiration Rune" "Greater Rebirth Rune" "Greater Robust Rune" "Greater Adept Rune" "Greater Resolve Rune"
 Show # Base Augments
     Class == "Augment"    
     SetFontSize 40
-	SetTextColor 128 0 128 255
-	SetBorderColor 128 0 128 255
-	SetBackgroundColor 255 255 255 168
-    MinimapIcon 0 Purple Hexagon
-    PlayEffect Purple
-	PlayAlertSound 2 300
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+    SetBackgroundColor 163 53 238 168
+    MinimapIcon 2 Purple Circle
+    PlayEffect Purple Temp
+    PlayAlertSound 2 300
 
 #===============================================================================================================
-# End of Augments
+# [008] Flasks and Charms
 #===============================================================================================================
-#===============================================================================================================
-# [0006] Flasks and Charms
-#===============================================================================================================
+Hide # Bad Charms
+    BaseType == "Thawing Charm" "Dousing Charm" "Grounding Charm" "Stone Charm" "Ruby Charm" "Sapphire Charm" "Topaz Charm"
 Show # Magic Charms
 	Rarity Magic
 	Class == "Charms"
-	SetFontSize 40
-	SetTextColor 255 255 255 255
+    SetFontSize 40
+    SetBackgroundColor 0 0 0 168
+    SetTextColor 51 153 255 255
     SetBorderColor 51 153 255 255
-	SetBackgroundColor 0 128 0 168
 
 Show # Normal Charms
 	Rarity Normal
 	Class == "Charms"
-	SetFontSize 40
-	SetTextColor 255 255 255 255
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
-	SetBackgroundColor 0 128 0 168
 
 # Show # Magic Life Flasks
 #     Rarity Magic
@@ -320,51 +303,321 @@ Hide # Base Flasks
     Class == "Mana Flasks" "Life Flasks"
 
 #===============================================================================================================
-# End of Flasks and Charms
+# [009] Jewellery
 #===============================================================================================================
-#===============================================================================================================
-# [0006] Specific Gear
-#===============================================================================================================
-# Best Jewellery
-# Show # Rare Amulets
-#     Rarity Rare
-#     BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet"
-#     SetFontSize 40
-#     SetBackgroundColor 255 255 0 168
-#     SetTextColor 0 0 0 255
-#     SetBorderColor 0 0 0 255
-#     MinimapIcon 2 Yellow UpsideDownHouse
-#     PlayEffect Yellow
-#     CustomAlertSound "sounds/rareAmulet.wav" 300
-
-# Show # Magic Amulets
-#     Rarity Magic
-#     BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet"
-#     SetTextColor 0 0 0 255
-#     SetBorderColor 0 0 0 255
-#     SetBackgroundColor 51 153 255 168
-#     SetFontSize 40
-#     MinimapIcon 2 Blue UpsideDownHouse
-#     PlayEffect Blue
-#     CustomAlertSound "sounds/magicAmulet.wav" 300
-
-# Show # Normal Amulets
-    # Rarity Normal
-    # BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet"
-    # SetTextColor 0 0 0 255
-    # SetBorderColor 0 0 0 255
-    # SetBackgroundColor 255 255 255 168
-    # SetFontSize 40
-    # MinimapIcon 2 White UpsideDownHouse
-    # PlayEffect White
-    # CustomAlertSound "sounds/amulet.ogg" 300
-
-
-
-# Best Gloves
+# Best Amulets
 Show # Rare
     Rarity Rare
-    BaseType == "Knightly Mitts"
+    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet" "Bloodstone Amulet" "Solar Amulet" "Pearlescent Amulet"
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic
+    Rarity Magic
+    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet" "Bloodstone Amulet" "Solar Amulet" "Pearlescent Amulet"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal
+    Rarity Normal
+    BaseType == "Lapis Amulet" "Amber Amulet" "Stellar Amulet" "Jade Amulet" "Bloodstone Amulet" "Solar Amulet" "Pearlescent Amulet"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+# Best Rings
+Show # Rare
+    Rarity Rare
+    BaseType == "Ruby Ring" "Sapphire Ring" "Topaz Ring" "Amethyst Ring" "Prismatic Ring"
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic
+    Rarity Magic
+    BaseType == "Ruby Ring" "Sapphire Ring" "Topaz Ring" "Amethyst Ring" "Prismatic Ring"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Amulets
+    Rarity Normal
+    BaseType == "Ruby Ring" "Sapphire Ring" "Topaz Ring" "Amethyst Ring" "Prismatic Ring"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+# Best belts
+Show # Rare
+    Rarity Rare
+    BaseType == "Rawhide Belt" "Plate Belt"
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic
+    Rarity Magic
+    BaseType == "Rawhide Belt" "Plate Belt"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Amulets
+    Rarity Normal
+    BaseType == "Rawhide Belt" "Plate Belt"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+
+# Base Jewellery
+Show # Rare Jewellery
+    Class == "Amulets" "Rings" "Belts"
+    Rarity Rare
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 38
+    SetTextColor 255 255 0 255
+    SetBorderColor 255 255 0 255
+
+Show # Magic Jewellery
+    Class == "Amulets" "Rings" "Belts"
+    Rarity Magic
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 38
+    SetTextColor 51 153 255 255
+    SetBorderColor 51 153 255 255
+
+Show # Normal Jewellery
+    Rarity Normal
+    Class == "Amulets" "Rings" "Belts"
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 38
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 255 255 255
+
+
+#===============================================================================================================
+# [010] Weapons
+#===============================================================================================================
+# BIS Weapons
+Show # Rare Greatsword
+    Rarity Rare
+    BaseType == "Greatsword"
+    SetFontSize 42
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Greatsword
+    Rarity Magic
+    BaseType == "Greatsword"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 42
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Greatsword
+    Rarity Normal
+    BaseType == "Greatsword"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 42
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+
+Show # Rare Lithe Blade
+    Rarity Rare
+    BaseType == "Lithe Blade"
+    AreaLevel <= 73
+    SetFontSize 42
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Lithe Blade
+    Rarity Magic
+    BaseType == "Lithe Blade"
+    AreaLevel <= 73
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 42
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Lithe Blade
+    Rarity Normal
+    Class == "Two Hand Swords"
+    BaseType == "Lithe Blade"
+    AreaLevel <= 73
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 42
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Flamberge
+    Rarity Rare
+    BaseType == "Flamberge"
+    AreaLevel <= 72
+    SetFontSize 42
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Flamberge
+    Rarity Magic
+    BaseType == "Flamberge"
+    AreaLevel <= 72
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 42
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Flamberge
+    Rarity Normal
+    Class == "Two Hand Swords"
+    BaseType == "Flamberge"
+    AreaLevel <= 72
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 42
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+
+Show # Rare Hungering Longsword
+    Rarity Rare
+    BaseType == "Hungering Longsword"
+    AreaLevel <= 71
+    SetFontSize 42
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Hungering Longsword
+    Rarity Magic
+    BaseType == "Hungering Longsword"
+    AreaLevel <= 71
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 42
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Hungering Longsword
+    Rarity Normal
+    BaseType == "Hungering Longsword"
+    AreaLevel <= 71
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 42
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Dread Longsword
+    Rarity Rare
+    BaseType == "Dread Longsword"
+    AreaLevel <= 67
+    SetFontSize 42
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Dread Longsword
+    Rarity Magic
+    BaseType == "Dread Longsword"
+    AreaLevel <= 67
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 42
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Dread Longsword
+    Rarity Normal
+    BaseType == "Dread Longsword"
+    AreaLevel <= 67
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 42
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+# Base Weapons
+Show # Rare
+    Class == "Two Hand Swords"
+    Rarity Rare
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 38
+    SetTextColor 255 255 0 255
+    SetBorderColor 255 0 0 255
+Show # Magic
+    Class == "Two Hand Swords"
+    Rarity Magic
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 38
+    SetTextColor 51 153 255 255
+    SetBorderColor 255 0 0 255
+Show # Normal
+    Class == "Two Hand Swords"
+    Rarity Normal
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 38
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 0 0 255
+
+
+#===============================================================================================================
+# [011] Armour
+#===============================================================================================================
+# Best Gloves
+Show # Rare Massive Mitts
+    Rarity Rare
+    BaseType == "Massive Mitts"
     SetFontSize 40
     SetBackgroundColor 255 255 0 168
     SetTextColor 0 0 0 255
@@ -372,9 +625,9 @@ Show # Rare
     MinimapIcon 2 Yellow UpsideDownHouse
     PlayEffect Yellow
 
-Show # Magic
+Show # Magic Massive Mitts
     Rarity Magic
-    BaseType == "Knightly Mitts"
+    BaseType == "Massive Mitts"
     SetTextColor 0 0 0 255
     SetBorderColor 255 140 0 255
     SetBackgroundColor 51 153 255 168
@@ -382,9 +635,105 @@ Show # Magic
     MinimapIcon 2 Blue UpsideDownHouse
     PlayEffect Blue
 
-Show # Normal
+Show # Normal Massive Mitts
+    Rarity Normal
+    BaseType == "Massive Mitts"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Vaal Mitts
+    Rarity Rare
+    BaseType == "Vaal Mitts"
+    AreaLevel <= 80
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Vaal Mitts
+    Rarity Magic
+    BaseType == "Vaal Mitts"
+    AreaLevel <= 80
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Vaal Mitts
+    Rarity Normal
+    BaseType == "Vaal Mitts"
+    AreaLevel <= 80
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Ornate Mitts
+    Rarity Rare
+    BaseType == "Ornate Mitts"
+    AreaLevel <= 75
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Ornate Mitts
+    Rarity Magic
+    BaseType == "Ornate Mitts"
+    AreaLevel <= 75
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Ornate Mitts
+    Rarity Normal
+    BaseType == "Ornate Mitts"
+    AreaLevel <= 75
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Knightly Mitts
+    Rarity Rare
+    BaseType == "Knightly Mitts"
+    AreaLevel <= 70
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Knightly Mitts
+    Rarity Magic
+    BaseType == "Knightly Mitts"
+    AreaLevel <= 70
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 140 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Knightly Mitts
     Rarity Normal
     BaseType == "Knightly Mitts"
+    AreaLevel <= 70
     SetTextColor 0 0 0 255
     SetBorderColor 255 140 0 255
     SetBackgroundColor 255 255 255 168
@@ -394,9 +743,9 @@ Show # Normal
 
 
 # Best Boots
-Show # Rare
+Show # Rare Tasalian Greaves
     Rarity Rare
-    BaseType == "Bulwark Greaves"
+    BaseType == "Tasalian Greaves"
     SetFontSize 40
     SetBackgroundColor 255 255 0 168
     SetTextColor 0 0 0 255
@@ -404,9 +753,9 @@ Show # Rare
     MinimapIcon 2 Yellow UpsideDownHouse
     PlayEffect Yellow
 
-Show # Magic
+Show # Magic Tasalian Greaves
     Rarity Magic
-    BaseType == "Bulwark Greaves"
+    BaseType == "Tasalian Greaves"
     SetTextColor 0 0 0 255
     SetBorderColor 0 255 0 255
     SetBackgroundColor 51 153 255 168
@@ -414,9 +763,105 @@ Show # Magic
     MinimapIcon 2 Blue UpsideDownHouse
     PlayEffect Blue
 
-Show # Normal
+Show # Normal Tasalian Greaves
+    Rarity Normal
+    BaseType == "Tasalian Greaves"
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Vaal Greaves
+    Rarity Rare
+    BaseType == "Vaal Greaves"
+    AreaLevel <= 80
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Vaal Greaves
+    Rarity Magic
+    BaseType == "Vaal Greaves"
+    AreaLevel <= 80
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Vaal Greaves
+    Rarity Normal
+    BaseType == "Vaal Greaves"
+    AreaLevel <= 80
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Ornate Greaves
+    Rarity Rare
+    BaseType == "Ornate Greaves"
+    AreaLevel <= 75
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Ornate Greaves
+    Rarity Magic
+    BaseType == "Ornate Greaves"
+    AreaLevel <= 75
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Ornate Greaves
+    Rarity Normal
+    BaseType == "Ornate Greaves"
+    AreaLevel <= 75
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Bulwark Greaves
+    Rarity Rare
+    BaseType == "Bulwark Greaves"
+    AreaLevel <= 70
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Bulwark Greaves
+    Rarity Magic
+    BaseType == "Bulwark Greaves"
+    AreaLevel <= 70
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 255 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Bulwark Greaves
     Rarity Normal
     BaseType == "Bulwark Greaves"
+    AreaLevel <= 70
     SetTextColor 0 0 0 255
     SetBorderColor 0 255 0 255
     SetBackgroundColor 255 255 255 168
@@ -425,10 +870,140 @@ Show # Normal
     PlayEffect White
 
 
-# Best Helmets/Body
+# Best Helmets
+Show # Rare Imperial Greathelm
+    Rarity Rare
+    BaseType == "Imperial Greathelm"
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168 
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Imperial Greathelm
+    Rarity Magic
+    BaseType == "Imperial Greathelm"
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Imperial Greathelm
+    Rarity Normal
+    BaseType == "Imperial Greathelm"
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Paragon Greathelm
+    Rarity Rare
+    BaseType == "Paragon Greathelm"
+    AreaLevel <= 80
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168 
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Paragon Greathlem
+    Rarity Magic
+    BaseType == "Paragon Greathelm"
+    AreaLevel <= 80
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Paragon Greathelm
+    Rarity Normal
+    BaseType == "Paragon Greathelm"
+    AreaLevel <= 80
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+Show # Rare Masked Greathelm
+    Rarity Rare
+    BaseType == "Masked Greathelm"
+    AreaLevel <= 75
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168 
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Warmonger Greathlem
+    Rarity Magic
+    BaseType == "Masked Greathelm"
+    AreaLevel <= 75
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Masked Greathelm
+    Rarity Normal
+    BaseType == "Masked Greathelm"
+    AreaLevel <= 75
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+
+Show # Rare Warmonger Greathlem
+    Rarity Rare
+    BaseType == "Warmonger Greathelm"
+    AreaLevel <= 70
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168 
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+
+Show # Magic Warmonger Greathlem
+    Rarity Magic
+    BaseType == "Warmonger Greathelm"
+    AreaLevel <= 70
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+
+Show # Normal Warmonger Greathlem
+    Rarity Normal
+    BaseType == "Warmonger Greathelm"
+    AreaLevel <= 70
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+
+
+
+# Best Body Armour
 Show # Rare
     Rarity Rare
-    BaseType == "Warmonger Greathelm" "Soldier Cuirass"
+    BaseType == "Soldier Cuirass" "Abyssal Cuirass"
     SetFontSize 40
     SetBackgroundColor 255 255 0 168 
     SetTextColor 0 0 0 255
@@ -438,7 +1013,7 @@ Show # Rare
 
 Show # Magic
     Rarity Magic
-    BaseType == "Warmonger Greathelm" "Soldier Cuirass"
+    BaseType == "Soldier Cuirass" "Abyssal Cuirass"
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 51 153 255 168
@@ -448,77 +1023,16 @@ Show # Magic
 
 Show # Normal
     Rarity Normal
-    BaseType == "Warmonger Greathelm" "Soldier Cuirass"
+    BaseType == "Soldier Cuirass" "Abyssal Cuirass"
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
     SetBackgroundColor 255 255 255 168
     SetFontSize 40
     MinimapIcon 2 White UpsideDownHouse
     PlayEffect White
-# BIS Weapons
-Show # Rare
-    Rarity Rare
-    Class == "Two Hand Swords"
-    BaseType == "Dread Longsword" "Flamberge"
-    SetFontSize 42
-    SetBackgroundColor 255 255 0 168
-    SetTextColor 0 0 0 255
-    SetBorderColor 255 0 0 255
-    MinimapIcon 2 Yellow UpsideDownHouse
-    PlayEffect Yellow
 
-Show # Magic
-    Rarity Magic
-    Class == "Two Hand Swords"
-    BaseType == "Dread Longsword" "Flamberge"
-    SetTextColor 0 0 0 255
-    SetBorderColor 255 0 0 255
-    SetBackgroundColor 51 153 255 168
-    SetFontSize 42
-    MinimapIcon 2 Blue UpsideDownHouse
-    PlayEffect Blue
-Show # Normal
-    Rarity Normal
-    Class == "Two Hand Swords"
-    BaseType == "Dread Longsword" "Flamberge"
-    SetTextColor 0 0 0 255
-    SetBorderColor 255 0 0 255
-    SetBackgroundColor 255 255 255 168
-    SetFontSize 42
-    MinimapIcon 2 White UpsideDownHouse
-    PlayEffect White
-Show # Rare
-    Rarity Rare
-    Class == "One Hand Swords"
-    BaseType == "Dark Blade"
-    SetFontSize 42
-    SetBackgroundColor 255 255 0 168
-    SetTextColor 0 0 0 255
-    SetBorderColor 255 0 0 255
-    MinimapIcon 2 Yellow UpsideDownHouse
-    PlayEffect Yellow
-# Highlight Weapons by Type
-Show # Rare
-    Class == "Two Hand Swords"
-    Rarity Rare
-    SetBackgroundColor 0 0 0 168
-    SetFontSize 40
-    SetTextColor 255 255 0 255
-    SetBorderColor 255 0 0 255
-# Show # Magic
-#     Class == "Two Hand Swords"
-#     Rarity Magic
-#     SetBackgroundColor 0 0 0 168
-#     SetFontSize 40
-#     SetTextColor 51 153 255 255
-#     SetBorderColor 255 0 0 255
-# Show # Normal
-#     Class == "Two Hand Swords"
-#     Rarity Normal
-#     SetBackgroundColor 0 0 0 168
-#     SetFontSize 40
-#     SetTextColor 255 255 255 255
-#     SetBorderColor 255 0 0 255
+
+
 
 # Helmets
 Show # Rare
@@ -656,6 +1170,9 @@ Show # Rare
     # SetTextColor 255 255 255 255
     # SetBorderColor 0 200 0 255
 
+#===============================================================================================================
+# [012] General Gear
+#===============================================================================================================
 Hide # Armour
     Rarity Normal Magic Rare
     Class == "Body Armours" "Helmets" "Gloves" "Boots"
@@ -663,36 +1180,7 @@ Hide # Armour
 Hide # Weapons
     Class == "Daggers" "Wands" "One Hand Maces" "Sceptres" "Spears" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields" "Talismans" "Bucklers"
     Rarity Normal Magic Rare
-#===============================================================================================================
-# End of Specific Gear
-#===============================================================================================================
-#===============================================================================================================
-# [0008] General Gear
-#===============================================================================================================
-# Jewellery
-Show # Rare Jewellery
-    Class == "Amulets" "Belts" "Rings"
-    Rarity Rare
-    SetTextColor 255 255 0 255
-    SetBackgroundColor 0 0 0 168
-    SetFontSize 40
-    SetBorderColor 255 255 0 255
 
-Show # Magic Jewellery
-    Class == "Amulets" "Belts" "Rings"
-    Rarity Magic
-    SetBackgroundColor 0 0 0 168
-    SetFontSize 40
-    SetTextColor 51 153 255 255
-    SetBorderColor 51 153 255 255
-
-Show # Normal Jewellery
-    Class == "Amulets" "Belts" "Rings"
-    Rarity Normal
-    SetBackgroundColor 0 0 0 168
-    SetFontSize 40
-    SetTextColor 255 255 255 255
-    SetBorderColor 255 255 255 255
 # Jewels
 Show # Rare Jewels
     Class == "Jewels"
@@ -709,24 +1197,7 @@ Show # Magic Jewels
     SetBorderColor 51 153 255 255
     SetFontSize 40
     SetTextColor 51 153 255 255
-
-
-Show # Magic Gloves
-    Rarity Magic
-    SetBackgroundColor 0 0 0 0
-    SetFontSize 32
-    SetTextColor 51 153 255 255
-    Class == "Gloves"
-    SetBorderColor 255 165 0 255
-
-Show # Magic Boots
-    Rarity Magic
-    SetBackgroundColor 0 0 0 0
-    SetFontSize 32
-    SetTextColor 51 153 255 255
-    Class == "Boots"
-    SetBorderColor 0 200 0 255
-
+# Items
 Show # Rare
     Rarity Rare
     SetBackgroundColor 0 0 0 0
@@ -744,7 +1215,3 @@ Show # Normal
     SetTextColor 255 255 255 255
     SetBackgroundColor 0 0 0 0
     SetFontSize 32
-
-#===============================================================================================================
-# End of General Gear
-#===============================================================================================================
