@@ -201,7 +201,7 @@ Show # Support Gems
     PlayEffect Cyan Temp
     MinimapIcon 1 Cyan Triangle
     SetBackgroundColor 0 0 0 168
-        PlayAlertSound 2 300
+    PlayAlertSound 2 300
 
 Show # Skill Gems
     BaseType == "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 20)"
