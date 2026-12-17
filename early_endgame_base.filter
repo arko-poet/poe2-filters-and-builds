@@ -10,6 +10,16 @@ Show
     PlayAlertSound 13 300
     MinimapIcon 0 Brown Star
     PlayEffect Brown
+
+Show
+    BaseType == "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key" "Twilight Reliquary Key"
+    SetFontSize 40
+	SetTextColor 255 117 24 255
+	SetBorderColor 255 117 24 255
+	SetBackgroundColor 0 0 0 168
+    PlayAlertSound 13 300
+    MinimapIcon 0 Brown Star
+    PlayEffect Brown
 #===============================================================================================================
 # [002] Maps
 #===============================================================================================================
@@ -180,7 +190,7 @@ Show # T5 Currency
     SetBackgroundColor 255 255 255 168
     MinimapIcon 2 White Circle
 Hide # Currency
-    BaseType == "Scroll of Wisdom" "Regal Shard"
+    BaseType == "Scroll of Wisdom" "Regal Shard" "Arcanist's Etcher"
 Show # Base Currency
     Class == "Stackable Currency"
     SetFontSize 38
@@ -201,8 +211,16 @@ Show # Support Gems
     PlayEffect Cyan Temp
     MinimapIcon 1 Cyan Triangle
     SetBackgroundColor 0 0 0 168
-        PlayAlertSound 2 300
-
+    PlayAlertSound 2 300
+Show # Lineage
+	Class == "Support Gems"
+    SetFontSize 40
+	SetTextColor 255 117 24 255
+	SetBorderColor 255 117 24 255
+	SetBackgroundColor 0 0 0 168
+    PlayAlertSound 13 300
+    MinimapIcon 0 Brown Star
+    PlayEffect Brown
 Show # Skill Gems
     BaseType == "Uncut Skill Gem (Level 14)" "Uncut Skill Gem (Level 15)" "Uncut Skill Gem (Level 16)" "Uncut Skill Gem (Level 17)" "Uncut Skill Gem (Level 18)" "Uncut Skill Gem (Level 19)" "Uncut Skill Gem (Level 20)"
     SetFontSize 40
@@ -222,15 +240,6 @@ Show # Spirit Gems
     MinimapIcon 1 Cyan Triangle
     SetBackgroundColor 0 0 0 168
     PlayAlertSound 2 300
-Show # Unique
-	Class == "Skill Gems" "Support Gems"
-    SetFontSize 40
-	SetTextColor 255 117 24 255
-	SetBorderColor 255 117 24 255
-	SetBackgroundColor 0 0 0 168
-    PlayAlertSound 13 300
-    MinimapIcon 0 Brown Star
-    PlayEffect Brown
 #===============================================================================================================
 # [007] Augments
 #===============================================================================================================
@@ -251,7 +260,7 @@ Show # Base Augments
 #===============================================================================================================
 Hide # Bad Charms
     BaseType == "Thawing Charm" "Dousing Charm" "Grounding Charm" "Stone Charm" "Ruby Charm" "Sapphire Charm" "Topaz Charm"
-Show # Magic Charms
+Show # Magic Charmsc
 	Rarity Magic
 	Class == "Charms"
     SetFontSize 40
@@ -267,38 +276,42 @@ Show # Normal Charms
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
 
-# Show # Magic Life Flasks
-#     Rarity Magic
-# 	Class == "Life Flasks"
-# 	BaseType "Ultimate"
-# 	SetFontSize 32
-#     SetBorderColor 51 153 255 255
-#     SetTextColor 255 255 255 255
-#     SetBackgroundColor 128 0 0 168
-# Show # Magic Mana Flasks
-#     Rarity Magic
-# 	Class == "Mana Flasks"
-# 	BaseType "Ultimate"
-# 	SetFontSize 32
-#     SetBorderColor 51 153 255 255
-#     SetTextColor 255 255 255 255
-#     SetBackgroundColor 0 0 128 168
-# Show # Normal Life Flasks
-#     Rarity Normal
-# 	Class == "Life Flasks"
-# 	BaseType "Ultimate"
-# 	SetFontSize 32
-#     SetBorderColor 255 255 255 255
-#     SetTextColor 255 255 255 255
-#     SetBackgroundColor 128 0 0 168
-# Show # Normal Mana Flasks
-#     Rarity Normal
-# 	Class == "Mana Flasks"
-# 	BaseType "Ultimate"
-# 	SetFontSize 32
-#     SetBorderColor 255 255 255 255
-#     SetTextColor 255 255 255 255
-#     SetBackgroundColor 0 0 128 168
+Show # Magic Life Flasks
+    Rarity Magic
+	Class == "Life Flasks"
+	BaseType "Ultimate"
+    AreaLevel < 75
+	SetFontSize 32
+    SetBorderColor 51 153 255 255
+    SetTextColor 255 255 255 255
+    SetBackgroundColor 128 0 0 168
+Show # Magic Mana Flasks
+    Rarity Magic
+	Class == "Mana Flasks"
+	BaseType "Ultimate"
+    AreaLevel < 75
+	SetFontSize 32
+    SetBorderColor 51 153 255 255
+    SetTextColor 255 255 255 255
+    SetBackgroundColor 0 0 128 168
+Show # Normal Life Flasks
+    Rarity Normal
+	Class == "Life Flasks"
+	BaseType "Ultimate"
+    AreaLevel < 75
+	SetFontSize 32
+    SetBorderColor 255 255 255 255
+    SetTextColor 255 255 255 255
+    SetBackgroundColor 128 0 0 168
+Show # Normal Mana Flasks
+    Rarity Normal
+	Class == "Mana Flasks"
+	BaseType "Ultimate"
+    AreaLevel < 75
+	SetFontSize 32
+    SetBorderColor 255 255 255 255
+    SetTextColor 255 255 255 255
+    SetBackgroundColor 0 0 128 168
 Hide # Base Flasks
     Class == "Mana Flasks" "Life Flasks"
 
@@ -368,7 +381,7 @@ Show # Normal Amulets
 # Best belts
 Show # Rare
     Rarity Rare
-    BaseType == "Rawhide Belt" "Plate Belt"
+    BaseType == "Rawhide Belt" "Plate Belt" "Utility Belt"
     SetFontSize 40
     SetBackgroundColor 255 255 0 168
     SetTextColor 0 0 0 255
@@ -378,7 +391,7 @@ Show # Rare
 
 Show # Magic
     Rarity Magic
-    BaseType == "Rawhide Belt" "Plate Belt"
+    BaseType == "Rawhide Belt" "Plate Belt" "Utility Belt"
     SetFontSize 40
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
@@ -388,7 +401,7 @@ Show # Magic
 
 Show # Normal Amulets
     Rarity Normal
-    BaseType == "Rawhide Belt" "Plate Belt"
+    BaseType == "Rawhide Belt" "Plate Belt" "Utility Belt"
     SetFontSize 40
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
@@ -1170,6 +1183,13 @@ Show # Rare
     # SetTextColor 255 255 255 255
     # SetBorderColor 0 200 0 255
 
+Show # Rare Targes
+    Class == "Targes"
+    Rarity Rare
+    SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+    SetTextColor 255 255 0 255
+    SetBorderColor 0 200 0 255
 #===============================================================================================================
 # [012] General Gear
 #===============================================================================================================
@@ -1178,7 +1198,7 @@ Hide # Armour
     Class == "Body Armours" "Helmets" "Gloves" "Boots"
 
 Hide # Weapons
-    Class == "Daggers" "Wands" "One Hand Maces" "Sceptres" "Spears" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields" "Talismans" "Bucklers"
+    Class == "Daggers" "Wands" "One Hand Maces" "Sceptres" "Spears" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields" "Talismans" "Bucklers" "One Hand Swords"
     Rarity Normal Magic Rare
 
 # Jewels

@@ -10,6 +10,16 @@ Show
     PlayAlertSound 13 300
     MinimapIcon 0 Brown Star
     PlayEffect Brown
+
+Show
+    BaseType == "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key" "Twilight Reliquary Key"
+    SetFontSize 40
+	SetTextColor 255 117 24 255
+	SetBorderColor 255 117 24 255
+	SetBackgroundColor 0 0 0 168
+    PlayAlertSound 13 300
+    MinimapIcon 0 Brown Star
+    PlayEffect Brown
 #===============================================================================================================
 # [002] Maps
 #===============================================================================================================
