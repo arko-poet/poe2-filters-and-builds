@@ -381,7 +381,7 @@ Show # Normal Amulets
 # Best belts
 Show # Rare
     Rarity Rare
-    BaseType == "Rawhide Belt" "Plate Belt" "Utility Belt"
+    BaseType == "Rawhide Belt" "Plate Belt"
     SetFontSize 40
     SetBackgroundColor 255 255 0 168
     SetTextColor 0 0 0 255
@@ -391,7 +391,7 @@ Show # Rare
 
 Show # Magic
     Rarity Magic
-    BaseType == "Rawhide Belt" "Plate Belt" "Utility Belt"
+    BaseType == "Rawhide Belt" "Plate Belt"
     SetFontSize 40
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
@@ -607,21 +607,21 @@ Show # Rare
     SetBackgroundColor 0 0 0 168
     SetFontSize 38
     SetTextColor 255 255 0 255
-    SetBorderColor 255 0 0 255
+    SetBorderColor 168 0 0 255
 Show # Magic
     Class == "Two Hand Swords"
     Rarity Magic
     SetBackgroundColor 0 0 0 168
     SetFontSize 38
     SetTextColor 51 153 255 255
-    SetBorderColor 255 0 0 255
+    SetBorderColor 168 0 0 255
 Show # Normal
     Class == "Two Hand Swords"
     Rarity Normal
     SetBackgroundColor 0 0 0 168
     SetFontSize 38
     SetTextColor 255 255 255 255
-    SetBorderColor 255 0 0 255
+    SetBorderColor 168 0 0 255
 
 
 #===============================================================================================================
@@ -1193,6 +1193,13 @@ Show # Rare Targes
 #===============================================================================================================
 # [012] General Gear
 #===============================================================================================================
+Show # Quality Weapons
+    Quality >= 1
+    Class == "Daggers" "One Hand Maces" "Spears" "Bows" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Talismans" "One Hand Swords" "Two Hand Swords"
+    SetFontSize 32
+    SetBorderColor 102 153 153 255
+    SetTextColor 102 153 153 255
+    SetBackgroundColor 0 0 0 168
 Hide # Armour
     Rarity Normal Magic Rare
     Class == "Body Armours" "Helmets" "Gloves" "Boots"
