@@ -280,13 +280,11 @@ Show # Magic Life Flasks
     Rarity Magic
 	Class == "Life Flasks"
 	BaseType "Ultimate"
-    AreaLevel < 75
 	SetFontSize 32
     SetBorderColor 51 153 255 255
     SetTextColor 255 255 255 255
     SetBackgroundColor 128 0 0 168
 Show # Magic Mana Flasks
-    Rarity Magic
 	Class == "Mana Flasks"
 	BaseType "Ultimate"
     AreaLevel < 75
@@ -294,24 +292,24 @@ Show # Magic Mana Flasks
     SetBorderColor 51 153 255 255
     SetTextColor 255 255 255 255
     SetBackgroundColor 0 0 128 168
-Show # Normal Life Flasks
-    Rarity Normal
-	Class == "Life Flasks"
-	BaseType "Ultimate"
-    AreaLevel < 75
-	SetFontSize 32
-    SetBorderColor 255 255 255 255
-    SetTextColor 255 255 255 255
-    SetBackgroundColor 128 0 0 168
-Show # Normal Mana Flasks
-    Rarity Normal
-	Class == "Mana Flasks"
-	BaseType "Ultimate"
-    AreaLevel < 75
-	SetFontSize 32
-    SetBorderColor 255 255 255 255
-    SetTextColor 255 255 255 255
-    SetBackgroundColor 0 0 128 168
+# Show # Normal Life Flasks
+#     Rarity Normal
+# 	Class == "Life Flasks"
+# 	BaseType "Ultimate"
+#     AreaLevel < 75
+# 	SetFontSize 32
+#     SetBorderColor 255 255 255 255
+#     SetTextColor 255 255 255 255
+#     SetBackgroundColor 128 0 0 168
+# Show # Normal Mana Flasks
+#     Rarity Normal
+# 	Class == "Mana Flasks"
+# 	BaseType "Ultimate"
+#     AreaLevel < 75
+# 	SetFontSize 32
+#     SetBorderColor 255 255 255 255
+#     SetTextColor 255 255 255 255
+#     SetBackgroundColor 0 0 128 168
 Hide # Base Flasks
     Class == "Mana Flasks" "Life Flasks"
 
@@ -401,7 +399,7 @@ Show # Magic
 
 Show # Normal Amulets
     Rarity Normal
-    BaseType == "Rawhide Belt" "Plate Belt" "Utility Belt"
+    BaseType == "Rawhide Belt" "Plate Belt"
     SetFontSize 40
     SetTextColor 0 0 0 255
     SetBorderColor 0 0 0 255
