@@ -52,7 +52,7 @@ Show # Relics
     PlayEffect Cyan
     PlayAlertSound 12 300
 Show # Keys
-    BaseType == "Bronze Key" "Gold Key" "Silver Key"
+    BaseType == "Bronze Key" "Gold Key" "Silver Key" "Cowardly Fate" "Deadly Fate" "Victorious Fate" "An Audience With The King"
     SetFontSize 40
     SetTextColor 128 255 128 255
     PlayEffect Green
@@ -259,7 +259,7 @@ Show # Base Augments
 # [008] Flasks and Charms
 #===============================================================================================================
 Hide # Bad Charms
-    BaseType == "Thawing Charm" "Dousing Charm" "Grounding Charm" "Stone Charm" "Ruby Charm" "Sapphire Charm" "Topaz Charm"
+    BaseType == "Dousing Charm" "Grounding Charm" "Stone Charm" "Ruby Charm" "Sapphire Charm" "Topaz Charm"
 Show # Magic Charmsc
 	Rarity Magic
 	Class == "Charms"
