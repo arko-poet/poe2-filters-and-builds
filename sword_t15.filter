@@ -52,7 +52,7 @@ Show # Relics
     PlayEffect Cyan
     PlayAlertSound 12 300
 Show # Keys
-    BaseType == "Bronze Key" "Gold Key" "Silver Key" "Cowardly Fate" "Deadly Fate" "Victorious Fate" "An Audience With The King"
+    BaseType == "Bronze Key" "Gold Key" "Silver Key" "Cowardly Fate" "Deadly Fate" "Victorious Fate" "An Audience With The King" "Expedition Logbook" "Raven's Reflection"
     SetFontSize 40
     SetTextColor 128 255 128 255
     PlayEffect Green
