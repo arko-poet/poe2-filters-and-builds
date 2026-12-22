@@ -11,6 +11,16 @@ Show
     MinimapIcon 0 Brown Star
     PlayEffect Brown
 
+Show # Chancing Bases
+    Class == "Utility Belt" "Heavt Belt"
+    Rarity == "Normal"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 128 255 128 168
+    MinimapIcon 0 Green Diamond
+    PlayAlertSound 12 300
+
 Show
     BaseType == "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key" "Twilight Reliquary Key"
     SetFontSize 40
@@ -52,7 +62,25 @@ Show # Relics
     PlayEffect Cyan
     PlayAlertSound 12 300
 Show # Keys
-    BaseType == "Bronze Key" "Gold Key" "Silver Key" "Cowardly Fate" "Deadly Fate" "Victorious Fate" "An Audience With The King" "Expedition Logbook" "Raven's Reflection"
+    BaseType == "Bronze Key" "Gold Key" "Silver Key"
+    SetFontSize 40
+    SetTextColor 128 255 128 255
+    PlayEffect Green
+    MinimapIcon 2 Green Diamond
+    SetBorderColor 128 255 128 255
+    SetBackgroundColor 0 0 0 168
+    PlayAlertSound 12 300
+Show # Invitations
+    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate"
+    SetFontSize 40
+    SetTextColor 128 255 128 255
+    PlayEffect Green
+    MinimapIcon 2 Green Diamond
+    SetBorderColor 128 255 128 255
+    SetBackgroundColor 0 0 0 168
+    PlayAlertSound 12 300
+Show # Logbook
+    Class == "Expedition Logbook"
     SetFontSize 40
     SetTextColor 128 255 128 255
     PlayEffect Green
@@ -163,7 +191,7 @@ Show # T3 Currency
     PlayEffect Purple Temp
     PlayAlertSound 2 300
 Show # T4 Currency
-    BaseType == "Orb of Transmutation" "Glassblower's Bauble" "Greater Orb of Transmutation" "Greater Orb of Augmentation" "Preserved Jawbone" "Gnawed Rib" "Exalted Orb" "Orb of Alchemy" "Orb of Augmentation" "Gnawed Jawbone" "Artificer's Orb" "Blacksmith's Whetstone" "Armourer's Scrap" "Regal Orb"
+    BaseType ==  "Glassblower's Bauble" "Greater Orb of Transmutation" "Preserved Jawbone" "Gnawed Rib" "Orb of Alchemy" "Gnawed Jawbone" "Artificer's Orb"
     SetFontSize 38
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
@@ -172,14 +200,14 @@ Show # T4 Currency
     PlayEffect Green Temp
     PlayAlertSound 11 300
 
-# Show # T5 Currency
-#     Class == "Stackable Currency"
-#     BaseType == "Lesser Jeweller's Orb" 
-#     SetFontSize 36
-#     SetTextColor 0 0 0 255
-#     SetBorderColor 0 0 0 255
-#     SetBackgroundColor 255 255 255 168
-#     MinimapIcon 2 White Circle
+Show # T5 Currency
+    Class == "Stackable Currency"
+    BaseType == "Orb of Transmutation" "Orb of Augmentation" "Greater Orb of Augmentation" "Exalted Orb" "Blacksmith's Whetstone" "Armourer's Scrap" "Regal Orb"
+    SetFontSize 36
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White Circle
 Hide # Currency
     BaseType == "Scroll of Wisdom" "Regal Shard" "Arcanist's Etcher" "Lesser Jeweller's Orb"
 Show # Base Currency
