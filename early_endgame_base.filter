@@ -12,7 +12,7 @@ Show
     PlayEffect Brown
 
 Show # Chancing Bases
-    Class == "Utility Belt" "Heavt Belt"
+    BaseType == "Utility Belt" "Heavy Belt"
     Rarity == "Normal"
     SetFontSize 40
     SetTextColor 0 0 0 255
@@ -20,6 +20,7 @@ Show # Chancing Bases
     SetBackgroundColor 128 255 128 168
     MinimapIcon 0 Green Diamond
     PlayAlertSound 12 300
+    PlayEffect Green
 
 Show
     BaseType == "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key" "Twilight Reliquary Key"
@@ -71,7 +72,7 @@ Show # Keys
     SetBackgroundColor 0 0 0 168
     PlayAlertSound 12 300
 Show # Invitations
-    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate"
+    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate" "Ancient Crisis Fragment" "Faded Crisis Fragment" "Weathered Crisis Fragment"
     SetFontSize 40
     SetTextColor 128 255 128 255
     PlayEffect Green

@@ -12,7 +12,7 @@ Show
     PlayEffect Brown
 
 Show # Chancing Bases
-    Class == "Utility Belt" "Heavt Belt"
+    BaseType == "Utility Belt" "Heavy Belt"
     Rarity == "Normal"
     SetFontSize 40
     SetTextColor 0 0 0 255
@@ -20,6 +20,7 @@ Show # Chancing Bases
     SetBackgroundColor 128 255 128 168
     MinimapIcon 0 Green Diamond
     PlayAlertSound 12 300
+    PlayEffect Green
 
 Show
     BaseType == "Olroth's Reliquary Key" "Ritualistic Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Xesht's Reliquary Key" "Zarokh's Reliquary Key" "Twilight Reliquary Key"
@@ -71,7 +72,7 @@ Show # Keys
     SetBackgroundColor 0 0 0 168
     PlayAlertSound 12 300
 Show # Invitations
-    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate"
+    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate" "Ancient Crisis Fragment" "Faded Crisis Fragment" "Weathered Crisis Fragment"
     SetFontSize 40
     SetTextColor 128 255 128 255
     PlayEffect Green
@@ -182,7 +183,7 @@ Show # T2 Currency
     PlayAlertSound 10 300
 
 Show # T3 Currency
-    BaseType == "Adaptive Alloy" "Cyclonic Alloy" "Exceptional Verisium" "Greater Exalted Orb" "Greater Regal Orb" "Mystic Alloy" "Revered Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Uhtred's Crest of the Chalice" "Vaal Orb" "Venerable Starlit Ore" "Exotic Coinage" "Perfect Orb of Augmentation" "Gemcutter's Prism" "Chaos Orb" "Preserved Rib" "Expansive Alloy" "Medved's Crest of the Circle" "Runic Alloy" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 18)" "Vorana's Crest of the Scythe"
+    BaseType == "Adaptive Alloy" "Cyclonic Alloy" "Exceptional Verisium" "Greater Exalted Orb" "Greater Regal Orb" "Mystic Alloy" "Revered Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Uhtred's Crest of the Chalice" "Vaal Orb" "Venerable Starlit Ore" "Exotic Coinage" "Perfect Orb of Augmentation" "Gemcutter's Prism" "Preserved Rib" "Expansive Alloy" "Medved's Crest of the Circle" "Runic Alloy" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 18)" "Vorana's Crest of the Scythe"
     SetFontSize 40
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
@@ -191,7 +192,7 @@ Show # T3 Currency
     PlayEffect Purple Temp
     PlayAlertSound 2 300
 Show # T4 Currency
-    BaseType ==  "Glassblower's Bauble" "Greater Orb of Transmutation" "Preserved Jawbone" "Gnawed Rib" "Orb of Alchemy" "Gnawed Jawbone" "Artificer's Orb"
+    BaseType ==  "Glassblower's Bauble" "Greater Orb of Transmutation" "Preserved Jawbone" "Gnawed Rib" "Orb of Alchemy" "Gnawed Jawbone" "Artificer's Orb" "Chaos Orb"
     SetFontSize 38
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
@@ -277,7 +278,7 @@ Show # Base Augments
 # [008] Flasks and Charms
 #===============================================================================================================
 Hide # Bad Charms
-    BaseType == "Dousing Charm" "Grounding Charm" "Stone Charm" "Ruby Charm" "Sapphire Charm" "Topaz Charm"
+    BaseType == "Grounding Charm" "Stone Charm" "Ruby Charm" "Sapphire Charm" "Topaz Charm"
 Show # Magic Charmsc
 	Rarity Magic
 	Class == "Charms"
