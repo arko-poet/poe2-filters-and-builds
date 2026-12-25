@@ -205,9 +205,9 @@ Show # Gemcutter's Prism
     MinimapIcon 2 Purple Circle
     PlayEffect Purple Temp
     CustomAlertSound "sounds/gcp.ogg" 300
-Show # Arcanist's Etcher
+Hide # Arcanist's Etcher
     BaseType == "Arcanist's Etcher"
-    AreaLevel < 6
+    AreaLevel > 5
     SetBorderColor 255 255 255 255
     SetTextColor 255 255 255 255
     SetBackgroundColor 102 153 153 168
@@ -312,45 +312,16 @@ Show # early scrolls
     SetBackgroundColor 169 169 169 168
     MinimapIcon 2 White Circle
     CustomAlertSound "sounds/wisdom.ogg" 300
-
-# Essences
-Show 
-    BaseType == "Lesser Essence of the Body" "Lesser Essence of Enhancement" "Lesser Essence of Haste" "Lesser Essence of the Infinite" "Lesser Essence of Insulation" "Lesser Essence of Thawing" "Lesser Essence of Grounding" "Lesser Essence of Opulence" "Essence of the Body" "Essence of Enhancement" "Essence of Haste" "Essence of the Infinite" "Essence of Insulation" "Essence of Thawing" "Essence of Grounding" "Essence of Opulence" "Greater Essence of the Body" "Greater Essence of Enhancement" "Greater Essence of Haste" "Greater Essence of the Infinite" "Greater Essence of Insulation" "Greater Essence of Thawing" "Greater Essence of Grounding" "Greater Essence of Opulence" "Lesser Essence of Sorcery"
-    SetFontSize 40
-    SetTextColor 255 255 255 255
-    SetBorderColor 255 255 255 255
-    SetBackgroundColor 255 0 255 168
-    MinimapIcon 2 Pink Moon
-    CustomAlertSound "sounds/essence.ogg" 300
-    PlayEffect Pink Temp
-
-Show 
-    BaseType == "Lesser Essence of Abrasion" "Lesser Essence of Flames" "Lesser Essence of Ice" "Lesser Essence of Electricity" "Essence of Abrasion" "Essence of Flames" "Essence of Ice" "Essence of Electricity"
-    AreaLevel <= 23
-    SetFontSize 40
-    SetTextColor 255 255 255 255
-    SetBorderColor 255 255 255 255
-    SetBackgroundColor 255 0 255 168
-    MinimapIcon 2 Pink Moon
-    CustomAlertSound "sounds/essence.ogg" 300
-    PlayEffect Pink Temp
-
-Show
-    BaseType == "Lesser Essence of Command" "Lesser Essence of Alacrity" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Battle" "Lesser Essence of Ruin" "Lesser Essence of the Mind" "Essence of Command" "Essence of Alacrity" "Essence of Seeking" "Essence of Sorcery" "Essence of Battle" "Essence of Ruin" "Essence of the Mind" "Lesser Essence of Abrasion" "Lesser Essence of Flames" "Lesser Essence of Ice" "Lesser Essence of Electricity" "Essence of Abrasion" "Essence of Flames" "Essence of Ice" "Essence of Electricity" "Greater Essence of Command" "Greater Essence of Alacrity" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Battle" "Greater Essence of Ruin" "Greater Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Flames" "Greater Essence of Ice" "Greater Essence of Electricity"
-    SetFontSize 32
-    SetTextColor 255 255 255 255
-    SetBackgroundColor 255 0 255 168
-
 # Remaining Currency
 Show
     Class == "Stackable Currency"
     SetFontSize 40
     SetTextColor 255 255 255 255
     SetBorderColor 255 255 255 255
-    SetBackgroundColor 0 140 80 168
-    MinimapIcon 2 Green Circle
-    PlayEffect Green Temp
-    PlayAlertSound 11 300
+    SetBackgroundColor 163 53 238 168
+    MinimapIcon 2 Purple Circle
+    PlayEffect Purple Temp
+    PlayAlertSound 2 300
 
 #===============================================================================================================
 # End of Campaign Currency
@@ -403,8 +374,9 @@ Show # Base Gems
 #===============================================================================================================
 # [0005] Augments
 #===============================================================================================================
-Show # Best Augements
-    BaseType == "Lesser Desert Rune" "Desert Rune" "Lesser Glacial Rune" "Glacial Rune" "Lesser Storm Rune" "Storm Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Storm Rune"
+Hide # Bad Augments
+    BaseType == "Lesser Mind Rune" "Mind Rune" "Greater Mind Rune" "Lesser Rebirth Rune" "Rebirth Rune" "Greater Rebirth Rune" "Lesser Inspiration Rune" "Inspiration Rune" "Greater Inspiration Rune" "Lesser Stone Rune" "Stone Rune" "Greater Stone Rune" "Lesser Vision Rune" "Vision Rune" "Greater Vision Rune" "Lesser Robust Rune" "Robust Rune" "Greater Robust Rune" "Lesser Adept Rune" "Adept Rune" "Greater Adept Rune" "Lesser Resolve Rune" "Resolve Rune" "Greater Resolve Rune"
+    AreaLevel > 5
     SetFontSize 40
 	SetTextColor 128 0 128 255
 	SetBorderColor 128 0 128 255
@@ -417,10 +389,14 @@ Show # Best Augements
 
 Show # Base Augments
     Class == "Augment"
-    SetFontSize 38
-	SetTextColor 153 102 204 255
-	SetBorderColor 153 102 204 255
-	SetBackgroundColor 0 0 0 168
+    SetFontSize 40
+	SetTextColor 128 0 128 255
+	SetBorderColor 128 0 128 255
+	SetBackgroundColor 255 255 255 168
+    MinimapIcon 0 Purple Hexagon
+    PlayEffect Purple
+	CustomAlertSound "sounds/rune.ogg" 300
+
 
 #===============================================================================================================
 # End of Augments
@@ -859,6 +835,17 @@ Hide # Base Flasks
 #===============================================================================================================
 # [0006] Specific Gear
 #===============================================================================================================
+# Chancing Bases
+Show # Chancing Bases
+    BaseType == "Sanctuary Sword"
+    Rarity == "Normal"
+    SetFontSize 40
+    SetTextColor 0 0 0 255
+    SetBorderColor 0 0 0 255
+    SetBackgroundColor 128 255 128 168
+    MinimapIcon 0 Green Diamond
+    PlayAlertSound 12 300
+    PlayEffect Green
 # Best Jewellery
 Show # Rare Amulets
     Rarity Rare
@@ -2453,40 +2440,73 @@ Show
 
 
 # Pounce Talismans
-# Show
-#     Rarity Rare
-#     BaseType == "Frenzied Talisman"
-#     SetFontSize 40
-#     SetBackgroundColor 255 255 0 168
-#     SetTextColor 0 0 0 255
-#     SetBorderColor 255 0 0 255
-#     MinimapIcon 2 Yellow UpsideDownHouse
-#     PlayEffect Yellow
-#     CustomAlertSound "sounds/talisman.ogg" 300
+Show
+    Rarity Rare
+    BaseType == "Frenzied Talisman"
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/talisman.ogg" 300
 
-# Show
-#     Rarity Magic
-#     BaseType == "Frenzied Talisman"
-#     SetTextColor 0 0 0 255
-#     SetBorderColor 255 0 0 255
-#     SetBackgroundColor 51 153 255 168
-#     SetFontSize 40
-#     MinimapIcon 2 Blue UpsideDownHouse
-#     PlayEffect Blue
-#     CustomAlertSound "sounds/talisman.ogg" 300
+Show
+    Rarity Magic
+    BaseType == "Frenzied Talisman"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/talisman.ogg" 300
 
-# Show
-#     Rarity Normal
-#     BaseType == "Frenzied Talisman"
-#     SetTextColor 0 0 0 255
-#     SetBorderColor 255 0 0 255
-#     SetBackgroundColor 255 255 255 168
-#     SetFontSize 40
-#     MinimapIcon 2 White UpsideDownHouse
-#     PlayEffect White
-#     CustomAlertSound "sounds/talisman.ogg" 300
+Show
+    Rarity Normal
+    BaseType == "Frenzied Talisman"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/talisman.ogg" 300
+# Dash Daggers
+Show
+    Rarity Rare
+    BaseType == "Simple Dagger"
+    SetFontSize 40
+    SetBackgroundColor 255 255 0 168
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareDagger.wav" 300
 
-# Weapon Progression
+Show
+    Rarity Magic
+    BaseType == "Simple Dagger"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 51 153 255 168
+    SetFontSize 40
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicDagger.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Simple Dagger"
+    SetTextColor 0 0 0 255
+    SetBorderColor 255 0 0 255
+    SetBackgroundColor 255 255 255 168
+    SetFontSize 40
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/dagger.wav" 300
+
+# Two Hand Sword Progression
 Show
     Rarity Rare
     BaseType == "Montante" "Regalia Longsword" "Dread Longsword"
@@ -2833,24 +2853,406 @@ Show
     MinimapIcon 2 White UpsideDownHouse
     PlayEffect White
     CustomAlertSound "sounds/sword.wav" 300
+# One Hand Sword Progression
+Show
+    Rarity Rare
+    BaseType == "Dark Blade"
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
 
+Show
+    Rarity Magic
+    BaseType == "Dark Blade"
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Dark Blade"
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Falchion"
+    AreaLevel < 63
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Falchion"
+    AreaLevel < 63
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Falchion"
+    AreaLevel < 63
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Commander Sword"
+    AreaLevel < 57
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Commander Sword"
+    AreaLevel < 57
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Commander Sword"
+    AreaLevel < 57
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Kopis"
+    AreaLevel < 54
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Kopis"
+    AreaLevel < 54
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Kopis"
+    AreaLevel < 54
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Cutlass"
+    AreaLevel < 51
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Cutlass"
+    AreaLevel < 51
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Cutlass"
+    AreaLevel < 51
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Slaughter Blade"
+    AreaLevel < 45
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Slaughter Blade"
+    AreaLevel < 45
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Slaughter Blade"
+    AreaLevel < 45
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Sickle Sword"
+    AreaLevel < 33
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Sickle Sword"
+    AreaLevel < 33
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Sickle Sword"
+    AreaLevel < 33
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Charred Shortsword"
+    AreaLevel < 27
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Charred Shortsword"
+    AreaLevel < 27
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Charred Shortsword"
+    AreaLevel < 27
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Scimitar"
+    AreaLevel < 22
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Scimitar"
+    AreaLevel < 22
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Scimitar"
+    AreaLevel < 22
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Sanctuary Sword"
+    AreaLevel < 16
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Sanctuary Sword"
+    AreaLevel < 16
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Sanctuary Sword"
+    AreaLevel < 16
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
+Show
+    Rarity Rare
+    BaseType == "Broadsword"
+    AreaLevel < 10
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 0 168
+    MinimapIcon 2 Yellow UpsideDownHouse
+    PlayEffect Yellow
+    CustomAlertSound "sounds/rareSword.wav" 300
+
+Show
+    Rarity Magic
+    BaseType == "Broadsword"
+    AreaLevel < 10
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 51 153 255 168
+    MinimapIcon 2 Blue UpsideDownHouse
+    PlayEffect Blue
+    CustomAlertSound "sounds/magicSword.wav" 300
+
+Show
+    Rarity Normal
+    BaseType == "Broadsword"
+    AreaLevel < 10
+    SetFontSize 42
+    SetTextColor 0 0 0 255
+    SetBorderColor 168 0 0 255
+    SetBackgroundColor 255 255 255 168
+    MinimapIcon 2 White UpsideDownHouse
+    PlayEffect White
+    CustomAlertSound "sounds/sword.wav" 300
 # Highlight Weapons by Type
 Show
-    Class == "Two Hand Swords"
+    Class == "Two Hand Swords" "One Hand Swords"
     Rarity Rare
     SetBackgroundColor 0 0 0 168
     SetFontSize 40
     SetTextColor 255 255 0 255
     SetBorderColor 255 0 0 255
 Show
-    Class == "Two Hand Swords"
+    Class == "Two Hand Swords" "One Hand Swords"
     Rarity Magic
     SetBackgroundColor 0 0 0 168
     SetFontSize 40
      SetTextColor 51 153 255 255
     SetBorderColor 255 0 0 255
 Show
-    Class == "Two Hand Swords"
+    Class == "Two Hand Swords" "One Hand Swords"
     Rarity Normal
     SetBackgroundColor 0 0 0 168
     SetFontSize 40
@@ -3022,12 +3424,12 @@ Hide # Normal 0 Armour
     BaseArmour == 0
 
 Hide # Magic Weapons
-    Class == "Daggers" "Wands" "One Hand Maces" "Sceptres" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields"
+    Class == "Wands" "One Hand Maces" "Sceptres" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields"
     AreaLevel > 5
     Rarity Magic
 
 Hide # Normal Weapons
-    Class == "Daggers" "Wands" "One Hand Maces" "Sceptres" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields"
+    Class == "Wands" "One Hand Maces" "Sceptres" "Bows" "Staves" "Two Hand Maces" "Quarterstaves" "Crossbows" "Traps" "Quivers" "Foci" "Tower Shields" "Crest Shields"
     AreaLevel > 1
     Rarity Normal
 

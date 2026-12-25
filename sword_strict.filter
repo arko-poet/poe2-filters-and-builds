@@ -72,7 +72,7 @@ Show # Keys
     SetBackgroundColor 0 0 0 168
     PlayAlertSound 12 300
 Show # Invitations
-    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate" "Ancient Crisis Fragment" "Faded Crisis Fragment" "Weathered Crisis Fragment"
+    BaseType == "An Audience with the King" "Breachlord Sac" "Breachstone" "Call of the Shadows" "Cowardly Fate" "Deadly Fate" "Idol of Estazunti" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "The Triskelion Reforged" "Victorious Fate" "Ancient Crisis Fragment" "Faded Crisis Fragment" "Weathered Crisis Fragment" "Origin Core"
     SetFontSize 40
     SetTextColor 128 255 128 255
     PlayEffect Green
